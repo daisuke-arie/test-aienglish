@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>やさしい英語ひとこと先生</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <p class="step-label" id="stepLabel">1/7 今日のひとこと</p>
+        <div class="progress" aria-hidden="true">
+          <span id="progressBar"></span>
+        </div>
+        <h1>やさしい英語<br />ひとこと先生</h1>
+        <p class="lead">日本語を1回入れるだけ。やさしい英語で、少しずつ話す練習をしましょう。</p>
+      </header>
+
+      <main id="screen" class="screen" aria-live="polite"></main>
+    </div>
+
+    <template id="inputTemplate">
+      <section class="panel">
+        <label class="large-label" for="japaneseInput">今日のひとことを日本語で入力してください</label>
+        <textarea
+          id="japaneseInput"
+          rows="5"
+          placeholder="例：今日は友だちとランチに行きました"
+        ></textarea>
+        <button class="primary-action" data-action="makeEnglish">やさしい英語にする</button>
+      </section>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
